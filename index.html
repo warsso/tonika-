@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tonika - Jeux Multi</title>
+  <style>
+    body { font-family: Arial; text-align: center; background-color: #f0f8ff; }
+    .menu { background-color: #4CAF50; padding: 15px; border-radius: 10px; margin: 20px; }
+    button { padding: 10px 20px; margin: 5px; background-color: #4CAF50; color: white; border: none; border-radius: 5px; cursor: pointer; }
+    .game { display: none; margin: 20px; padding: 20px; background-color: white; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <h1>Tonika - Jeux Multi</h1>
+    <button onclick="showGame('plox')">Plox</button>
+    <button onclick="showGame('archery')">Tir à l'arc</button>
+  </div>
+
+  <div id="plox" class="game">
+    <h2>Plox</h2>
+    <p>Bienvenue dans le jeu Plox ! Clique sur les blocs pour jouer.</p>
+  </div>
+
+  <div id="archery" class="game">
+    <h2>Tir à l'arc</h2>
+    <p>Bienvenue dans le jeu Tir à l'arc ! Clique sur la cible pour marquer des points.</p>
+  </div>
+
+  <script>
+    function showGame(gameId) {
+      document.querySelectorAll('.game').forEach(g => g.style.display = 'none');
+      document.getElementById(gameId).style.display = 'block';
+    }
+  </script>
+</body>
+</html>
